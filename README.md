@@ -40,7 +40,7 @@ Steam 版《Disney Epic Mickey 2: The Power of Two》三件套合并补丁：
 
 ## Steam Deck 备注
 
-- 分辨率一般不用手动改：全屏模式下游戏自己生成的 `AppSettings.ini` 就是 1280×800。真写错了再改：`steamapps/compatdata/245300/pfx/drive_c/users/steamuser/AppData/Roaming/Disney Interactive Studios/Epic Mickey 2/AppSettings.ini` 里的 `WindowWidth` / `WindowHeight`
+- 分辨率建议改成 1280×720：游戏画面按 16:9 设计，在 1280×800（16:10）下填满屏幕会裁掉左右边缘，贴角的 HUD（比如右上角奥斯华的头像）会显示不全；改成 720 后 HUD 完整，代价是上下有黑边。改法是把下面这个文件里的 `WindowWidth` 改 1280、`WindowHeight` 改 720（全屏下游戏自动生成的是 800，要手动改这一次）：`steamapps/compatdata/245300/pfx/drive_c/users/steamuser/AppData/Roaming/Disney Interactive Studios/Epic Mickey 2/AppSettings.ini` 里的 `WindowWidth` / `WindowHeight`
 - 「额外内容 → 影片」的短片字幕是汉化作者的外挂字幕程序，靠 Windows 窗口叠加，Deck/Proton 下用不了；主线剧情字幕在游戏文件内，不受影响
 
 ## 卸载
